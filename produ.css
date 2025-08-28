@@ -1,0 +1,64 @@
+.pewe{
+display: flex;
+flex-direction: row;
+width: 100%;
+height: 339vh;
+justify-content: center;
+gap: 1%;
+}
+
+.b12{width: 30%;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 1%;
+}
+
+.b13{width: 60%; overflow-y: hidden;}
+
+.plom{    text-decoration:underline 2px;
+   font-size: 28px;
+    margin-top: 4.5%;
+position: relative;
+left: 7%;}
+
+    .plom1{position: relative;
+right: 6%;
+margin-bottom: 15px;
+ text-decoration:underline #FFC400 2px; 
+ color: black;
+position: relative;
+font-family: sans-serif;
+}
+
+.plom3{    text-decoration:underline 2px;
+   font-size: 28px;
+    margin-top: 2.4%;
+position: relative;
+
+margin-bottom: 2%;
+
+}
+
+.protes{
+    overflow-y: hidden;
+    width: 100%;
+height: 106vh;
+display: grid;
+gap: 1%;
+grid-template-columns: 30% 30% 30%;
+grid-template-rows: 50% 50%;
+background-size: cover;
+}
+
+
+.produ24{    
+overflow-y: hidden;
+width: 100%;
+height: 255vh;
+display: grid;
+gap: 1%;
+grid-template-columns: 30% 30% 30%;
+grid-template-rows: 20% 20% 20% 20%;
+background-size: cover;
+}

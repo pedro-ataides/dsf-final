@@ -1,0 +1,119 @@
+*{border: 0;
+margin: 0;
+box-sizing:border-box ;
+overflow: hidden;
+text-decoration: none;
+}
+
+
+
+.psci{background-color: black;
+    width: 100%;
+height: 15vh;
+background-image: url(Novo\ Projetofina.png);
+background-size: cover;
+}
+
+.gray{width: 100%;
+height: 8vh;
+
+position: relative;
+top: 25%;
+display: flex;
+flex-direction:row ;
+}
+
+.peak{position: absolute    ;
+top: 25%;
+left: 35%;
+height:5vh;
+    width: 35%;
+background-color: white;
+display: flex;
+flex-direction:row ;
+border-radius: 30px;
+align-items: center;
+gap: 58%;
+}
+
+.fox{position: relative;
+left: 5%;
+font-size: 16px;
+font-family: sans-serif;
+}
+
+#batata{color:  rgb(6, 6, 6);
+font-size: 128%     ;
+}
+
+.aaa{margin: 0;
+position: relative;
+left: 20%;
+}
+
+.da{
+    
+height:5vh;
+    width: 10%;
+position: absolute;
+top: 25%;
+right: 9%;
+display: flex;
+flex-direction: row;
+align-items: center;
+gap: 50%;}
+
+#blas{color: white;
+font-size: 250%;
+position: relative;
+left: 75%;
+top: 30%;
+margin-right: 3%;
+}
+
+
+.bar{position: absolute;
+    width: 200px;
+height: 200px;
+background-color: blue;
+}
+
+
+
+#blas1{
+    height: 10vh;
+    width: 10vh;
+    position: absolute;
+left: 82%;
+top: 35%;
+
+}
+
+.vivi{width: 100%;
+height: 6vh;
+background-color: #000000d3;
+display: flex;
+justify-content: center;
+}
+
+.zizi{width: 85%;
+display: flex;
+flex-direction: row;
+color: #aa8200;
+align-items: center;
+
+font-family: sans-serif;
+font-size: 20px;
+}
+
+.yiyi{
+    width: 100%;
+    display: flex;
+flex-direction: row;
+gap: 7%;
+
+}
+
+.nini{text-decoration: none;
+color: #aa8200;
+}

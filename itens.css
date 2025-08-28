@@ -1,0 +1,116 @@
+.pokemo{width: 100%;
+height: 85vh;
+display: flex;
+justify-content: center;
+
+}
+
+.carta{
+overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+   margin-top: 1%;
+    width: 70%;
+height: 65vh;
+border:  solid #D8D8D8 2px;
+box-shadow: 0px 0px 4px 0px;
+}
+
+.divi1{
+width: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+border-right: solid #D8D8D8 2px ;
+height: 80vh;
+}
+
+
+.divi2{
+width: 50%;
+height: 40vh;
+display: flex;
+justify-content: center;
+}
+
+.yout{width: 80%;
+height: 50vh;
+background-color: blue;
+background-image: url(guitarra_headless_michael_raze_gmr500_wp_white_pearl_18768_1_c61a5b30d86cbd4d7ec28ae67aa22376.png);
+background-size: cover;
+background-position: 40%;
+}
+
+.tex1{ 
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+    gap: 5%;
+}
+
+.entra{color: black;
+font-size: 20px;
+}
+
+.codi{display: grid;
+width: 100%;
+height: 3vh;
+grid-template-columns: 50% 50%;
+grid-template-rows: 100%;
+font-size: 20px;
+}
+
+.fina1{width: 100%;
+height: 15vh;
+position: relative;
+top: 20%;
+display: flex;
+flex-direction: column;
+gap: 5%;
+overflow: hidden;
+}
+
+.preco{font-size: 26px;}
+
+.precote{display: flex;
+flex-direction: row;
+gap: 5%;
+font-size: 21px;
+color: #c09301;
+}
+
+#promo{text-decoration: line-through;
+color: #363636 ;}
+.comp{width: 80%;
+height: 5vh;
+background-color: black;
+color: white;
+font-size: 16px;
+font-family: sans-serif;
+transition: 0.5s;
+overflow: hidden;
+}
+
+.comp:hover {background-color: rgba(255, 255, 255, 0);
+border: 1px solid #FFC400;
+color: black;
+}
+
+.desc{    width: 70%;
+height: 65vh;
+display: flex;
+flex-direction: column;
+}
+
+.tavo{position: absolute;
+top: 90%;
+width: 100%;
+left: 15%;
+display: flex;
+flex-direction: column;
+
+}
+
+.pipi{font-size: 30px;}

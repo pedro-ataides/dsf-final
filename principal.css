@@ -1,0 +1,155 @@
+.sae{width: 85%;
+height: 395vh;
+
+position: relative;
+top: 7%;
+display: flex;
+flex-direction: column;
+gap: 1%;
+}
+.ego{overflow-y: scroll;
+
+height: 150vh;
+display: flex;
+
+justify-content: center;}
+
+.tba{font-family: sans-serif;
+position: relative;
+left: 2%;
+text-decoration:underline 5px;
+margin-bottom: 15px;   
+font-size: 24px; 
+}
+
+.isa{
+width: 100%;
+height: 52vh;
+    background-color: #D8D8D8;
+display: flex;
+flex-direction: row;
+align-items: center ;
+justify-content: center;
+    margin-bottom: 15px;
+    background-image: url(banner.png);
+    background-size: cover;
+}
+
+#quij{color: white;
+    position: relative;
+    right: 45%;
+    font-size: 35px;
+}
+
+#goia{
+    position: relative;
+    left: 45%;
+    font-size: 35px;
+}
+
+#a1{margin-bottom: 15px;}
+
+.jeg{width: 100%;
+height: 51vh;
+border:  solid #D8D8D8 2px;
+box-shadow: 0px 0px 4px 0px;
+
+}
+
+.fof{width: 100%;
+height: 30vh;
+
+background-size: cover;
+}
+
+.pop{margin-bottom: 5px;
+font-family: sans-serif;}
+
+#promo{text-decoration: line-through;
+color: #363636 ;
+font-size: 12px;}
+
+#rodape{font-size: 12px;}
+
+#preço{color: #aa8200}
+
+.banana{height: 5vh;
+width: 90%;
+position: relative;
+left: 5%;
+bottom: 1%;
+background-color: black;
+color: white;
+font-size: 16px;
+font-family: sans-serif;
+transition: 0.5s;
+}
+
+.banana:hover{background-color: rgba(0, 0, 0, 0);
+color: #000000;
+border: 1px solid #FFC400;
+}
+
+.conex {width: 95%;
+display: flex;
+flex-direction: row;
+gap: 1%;
+}
+
+.steve{width: 100%;
+display: flex;
+flex-direction: row;
+gap: 1%;
+align-items: center;}
+
+#goia22{font-size: 35px;
+text-decoration: none;
+color: black;
+}
+
+.dwaq{width: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pant{width: 100%;
+height: 15vh;
+
+display: flex;
+flex-direction: row;
+gap: 5%;
+
+}
+
+.griw{width: 100%;
+    height: 205vh;
+  
+display: grid;
+grid-template-rows: 25% 25% 25%;
+grid-template-columns: 19% 19% 19% 19% 19% ;
+gap: 1%;
+
+
+}
+
+.bottom{width: 50vh;
+height: 50vh;
+background-color: black;
+}
+
+.caqui{
+
+    height: 118vh;
+
+    
+   }
+    
+    .tbat{font-family: sans-serif;
+    font-size: 20px;
+    position: relative;
+    left: 2%;
+    text-decoration:underline 5px;
+    margin-bottom: 15px;    
+    }
+
